@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Test</title>
+    <style>
+        p {
+            background-color: #fffb00;
+            text-align: justify;
+        }
+        span {
+            background-color: #00c3ff;
+            text-align: justify;
+        }
+        
+        [type="text"] {
+            padding: 0.5em;
+            outline: none;
+            border: none;
+            border-bottom: 2px solid;
+            text-align: center;
+            transition: all 0.3s;
+            width: 300px;
+        }
+        [type="text"]:focus {
+            border-color: #0084ff;
+            background-color: #638fec;
+        }
+        [type="text"]::placeholder {
+            transition: opacity 0.3s;
+        }
+        [type="text"]:focus::placeholder {
+            opacity: 0;
+        }
+</style>
+</head>
+<body>
+    <div class="wrap">
+        <div class="top">
+            <h1>Moon Coffee</h1>
+            <p>향기로운 커피와 편안한 시간을 드리는 작은 커피샵</p>
+        </div>
+
+        <div class="menu-box">
+            <h2>대표 메뉴</h2>
+            <img src="image/coffee1.jpg" alt="아메리카노" class="menu-image">
+            <img src="image/coffee2.jpg" alt="라떼" class="menu-image">
+            <img src="image/dessert1.jpg" alt="디저트" class="menu-image">
+
+            <ul>
+                <li>아메리카노 - 3,500원</li>
+                <li>카페라떼 - 4,000원</li>
+                <li>치즈케이크 - 5,000원</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h2>가게 소개</h2>
+            <p>따뜻한 분위기에서 커피와 디저트를 즐길 수 있는 공간입니다.</p>
+            <p>주소: 서울시 어딘가 123</p>
+            <p>영업시간: 오전 9시 ~ 오후 10시</p>
+            <p>전화번호: 02-1234-5678</p>
+        </div>
+
+        <div class="music-box">
+            <h2>매장 음악</h2>
+            <audio controls autoplay loop>
+                <source src="Second Run.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+</body>
+</html>
